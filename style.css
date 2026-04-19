@@ -1,0 +1,11 @@
+.simple{
+    border: 15px solid blueviolet;
+    width: fit-content;
+    
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh ;
+}
